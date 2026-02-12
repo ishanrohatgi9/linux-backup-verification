@@ -1,0 +1,5 @@
+Linux Backup Verification Script This project is a simple Python based backup verification tool designed to simulate real world enterprise backup validation processes. The script checks whether a backup file: Exists Is not empty Is recent (within a defined time limit) 
+Why This Project? In production environments, backups are not just created - they must be verified. This tool demonstrates basic automation logic used in infrastructure and operations teams to validate backup integrity. Features File existence validation File size verification Backup freshness check based on modification time Clear pass/fail status messages Technologies Used Python Linux/macOS file system utilities os and time modules 
+How to Run Create a sample backup file: mkdir sample_backup touch sample_backup/backup_file.tar.gz 
+Run the script: python3 backup_verifier.py 
+Future Improvements Send email alert if backup fails Add logging to file Support multiple backup files Convert into a scheduled cron job
